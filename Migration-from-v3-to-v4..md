@@ -20,9 +20,6 @@ New:
 import ViSearch from 'visearch-javascript-sdk';
 
 const visearchClient = ViSearch();
-...
-
-const visearch = ViSearch();
 ```
 
 ### APIs
