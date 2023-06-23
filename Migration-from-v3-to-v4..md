@@ -4,6 +4,27 @@ The v4 SDK introduces a number of breaking changes, so if you're migrating from 
 
 ## Users
 
+## Initialization
+
+Old:
+
+```javascript
+import ViSearch from 'visearch-javascript-sdk';
+
+const { visearch } = new ViSearch();
+```
+
+New:
+
+```javascript
+import ViSearch from 'visearch-javascript-sdk';
+
+const visearchClient = ViSearch();
+...
+
+const visearch = ViSearch();
+```
+
 ### APIs
 
 Below is the list of APIs change.
