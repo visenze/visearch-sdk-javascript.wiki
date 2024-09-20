@@ -1,6 +1,6 @@
-# Migration from v3 to v4.
+# Migration from v3 to v4
 
-The v4 SDK introduces a number of breaking changes, so if you're migrating from v3 you can refer this guide for a smoother transition.
+The v4 SDK introduces a number of breaking changes; if you're migrating from v3, you can refer this guide for a smoother transition.
 
 ## Users
 
@@ -44,10 +44,3 @@ Below is the list of APIs change.
 | reset_session | resetSession |
 | resize_image | resizeImage |
 | generate_uuid | generateUuid |
-
-
-
-
-
-
-
